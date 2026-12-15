@@ -1,0 +1,436 @@
+{
+  "siteSettings": {
+    "brandName": {
+      "mr": "णमो गोल्ड & डायमंड",
+      "en": "Namo Gold & Diamond"
+    },
+    "tagline": {
+      "mr": "शुद्धता आणि खात्री (Purity & Surety)",
+      "en": "Purity & Surety"
+    },
+    "phone": "8010084418",
+    "whatsappNumber": "918010084418",
+    "address": {
+      "mr": "मॅट्रिक्स बिझनेस सेंटर, श्रीराम चौक, काल्डा कॉर्नर, छत्रपती संभाजीनगर",
+      "en": "Matrix Business Center, Shriram Chowk, Kalda Corner, Chhatrapati Sambhajinagar"
+    },
+    "landmarkAndParking": {
+      "mr": "श्रीराम चौक, काल्डा कॉर्नर जवळ, मॅट्रिक्स बिझनेस सेंटर. दुचाकी व चारचाकी पार्किंग उपलब्ध (शोरूम वेळ खात्री करणे बाकी).",
+      "en": "Located at Matrix Business Center near Shriram Chowk, Kalda Corner. Two-wheeler and four-wheeler street/building parking nearby."
+    },
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Matrix+Business+Center+Shriram+Chowk+Kalda+Corner+Chhatrapati+Sambhajinagar",
+    "storeHours": [
+      {
+        "days": {
+          "mr": "सोमवार – रविवार (शोरूमची अचूक वेळ निश्चित करणे बाकी)",
+          "en": "Mon – Sun (Exact showroom hours to be confirmed)"
+        },
+        "hours": "10:30 AM – 8:30 PM"
+      }
+    ],
+    "socialLinks": {}
+  },
+  "goldRate": {
+    "isVisible": true,
+    "rate24kPer10g": 78500,
+    "rate22kPer10g": 71950,
+    "rate18kPer10g": 58900,
+    "silverRatePerKg": 92500,
+    "updatedAt": "2026-12-15T10:30:00+05:30",
+    "disclaimer": {
+      "mr": "सूचक शोरूम दर; मेकिंग चार्जेस आणि GST स्वतंत्रपणे लागू राहतील. आजच्या अचूक दरासाठी 8010084418 वर कॉल करा.",
+      "en": "Indicative showroom rates; making charges and GST are extra. Call 8010084418 for confirmed live billing rates."
+    }
+  },
+  "collections": [
+    {
+      "id": "col-gold",
+      "slug": "gold",
+      "title": {
+        "mr": "सुवर्ण दागिने (Gold)",
+        "en": "Gold Jewellery"
+      },
+      "description": {
+        "mr": "दैनंदिन वापरासाठी आणि सण-समारंभांसाठी २२ कॅरेट (९१६) हॉलमार्क सुवर्ण दागिने.",
+        "en": "22K (916) hallmarked gold designs crafted for everyday elegance, gifting, and festive occasions."
+      },
+      "coverImage": "/images/catalogue/gold-necklace.jpg",
+      "sortOrder": 1,
+      "isVisible": true
+    },
+    {
+      "id": "col-diamond",
+      "slug": "diamond",
+      "title": {
+        "mr": "डायमंड दागिने (Diamond)",
+        "en": "Diamond Jewellery"
+      },
+      "description": {
+        "mr": "साखरपुडा, वाढदिवस आणि विशेष प्रसंगांसाठी प्रमाणित हिऱ्यांचे आकर्षक डिझाइन्स.",
+        "en": "Certified diamond rings, earrings, and pendants designed for engagements and milestone celebrations."
+      },
+      "coverImage": "/images/catalogue/diamond-ring.jpg",
+      "sortOrder": 2,
+      "isVisible": true
+    },
+    {
+      "id": "col-bridal",
+      "slug": "bridal",
+      "title": {
+        "mr": "वधू कलेक्शन (Bridal)",
+        "en": "Bridal Collection"
+      },
+      "description": {
+        "mr": "लग्नसराईसाठी पारंपरिक व आधुनिक राणी हार, चोकर आणि बांगड्यांचे खास कलेक्शन.",
+        "en": "Heritage bridal haar, choker sets, and wedding bangles curated for family wedding shopping."
+      },
+      "coverImage": "/images/catalogue/bridal-haar.jpg",
+      "sortOrder": 3,
+      "isVisible": true
+    },
+    {
+      "id": "col-coins",
+      "slug": "coins",
+      "title": {
+        "mr": "सोन्याची नाणी व वेढे (Coins)",
+        "en": "Coins & Bars"
+      },
+      "description": {
+        "mr": "गुंतवणूक आणि शुभ प्रसंगांसाठी २४ कॅरेट (९९९) शुद्ध सोन्याची नाणी व बार.",
+        "en": "24K (999) pure gold coins and bars for auspicious gifting and transparent bullion investment."
+      },
+      "coverImage": "/images/catalogue/gold-coin.jpg",
+      "sortOrder": 4,
+      "isVisible": true
+    },
+    {
+      "id": "col-silver",
+      "slug": "silver",
+      "title": {
+        "mr": "चांदीचे दागिने व वस्तू (Silver)",
+        "en": "Silver & Pooja Articles"
+      },
+      "description": {
+        "mr": "पूजेच्या वस्तू, मूर्ती, पैंजण आणि भेटवस्तूंसाठी शुद्ध चांदीचे कलेक्शन.",
+        "en": "Pure silver idols, pooja essentials, anklets, and auspicious gifting articles."
+      },
+      "coverImage": "/images/catalogue/silver-kalash.jpg",
+      "sortOrder": 5,
+      "isVisible": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-01",
+      "sku": "NGD-GL-001",
+      "slug": "traditional-mangalsutra-pendant",
+      "name": {
+        "mr": "पारंपरिक वाटी मंगळसूत्र",
+        "en": "Traditional Vati Mangalsutra"
+      },
+      "collectionSlug": "gold",
+      "subType": { "mr": "मंगळसूत्र", "en": "Mangalsutra" },
+      "image": "/images/catalogue/gold-necklace.jpg",
+      "purity": "22K (916) Hallmarked",
+      "weightRange": "12g – 18g",
+      "weightBucket": "15-30g",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": true,
+      "isPublished": true
+    },
+    {
+      "id": "prod-02",
+      "sku": "NGD-GL-002",
+      "slug": "classic-patla-gold-bangles",
+      "name": {
+        "mr": "नक्षीदार पाटल्या (जोडी)",
+        "en": "Handcrafted Patla Bangles (Pair)"
+      },
+      "collectionSlug": "gold",
+      "subType": { "mr": "बांगड्या", "en": "Bangles" },
+      "image": "/images/catalogue/gold-bangles.jpg",
+      "purity": "22K (916) Hallmarked",
+      "weightRange": "20g – 26g",
+      "weightBucket": "15-30g",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": true,
+      "isPublished": true
+    },
+    {
+      "id": "prod-03",
+      "sku": "NGD-GL-003",
+      "slug": "daily-wear-gold-chain",
+      "name": {
+        "mr": "दैनंदिन वापराची गोल्ड चेन",
+        "en": "Daily Wear Classic Gold Chain"
+      },
+      "collectionSlug": "gold",
+      "subType": { "mr": "चेन", "en": "Chain" },
+      "image": "/images/catalogue/gold-necklace.jpg",
+      "purity": "22K (916) Hallmarked",
+      "weightRange": "8g – 14g",
+      "weightBucket": "5-15g",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": false,
+      "isPublished": true
+    },
+    {
+      "id": "prod-04",
+      "sku": "NGD-DM-001",
+      "slug": "solitaire-promise-diamond-ring",
+      "name": {
+        "mr": "सॉलिटेअर प्रॉमिस डायमंड रिंग",
+        "en": "Solitaire Promise Diamond Ring"
+      },
+      "collectionSlug": "diamond",
+      "subType": { "mr": "अंगठी", "en": "Ring" },
+      "image": "/images/catalogue/diamond-ring.jpg",
+      "purity": "18K Gold • Certified Diamond",
+      "weightRange": "3.5g – 5.5g",
+      "weightBucket": "under-5g",
+      "linkedTrustDocId": "trust-diamond",
+      "isFeatured": true,
+      "isPublished": true
+    },
+    {
+      "id": "prod-05",
+      "sku": "NGD-DM-002",
+      "slug": "halo-diamond-stud-earrings",
+      "name": {
+        "mr": "हेलो डायमंड टॉप्स",
+        "en": "Halo Diamond Stud Earrings"
+      },
+      "collectionSlug": "diamond",
+      "subType": { "mr": "कानातील", "en": "Earrings" },
+      "image": "/images/catalogue/diamond-ring.jpg",
+      "purity": "18K Gold • Certified Diamond",
+      "weightRange": "4g – 6g",
+      "weightBucket": "5-15g",
+      "linkedTrustDocId": "trust-diamond",
+      "isFeatured": false,
+      "isPublished": true
+    },
+    {
+      "id": "prod-06",
+      "sku": "NGD-BR-001",
+      "slug": "maharani-bridal-layered-haar",
+      "name": {
+        "mr": "महाराणी वधू राणी हार सेट",
+        "en": "Maharani Bridal Layered Haar Set"
+      },
+      "collectionSlug": "bridal",
+      "subType": { "mr": "वधू हार", "en": "Bridal Haar" },
+      "image": "/images/catalogue/bridal-haar.jpg",
+      "purity": "22K (916) Hallmarked",
+      "weightRange": "42g – 58g",
+      "weightBucket": "30g-plus",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": true,
+      "isPublished": true
+    },
+    {
+      "id": "prod-07",
+      "sku": "NGD-BR-002",
+      "slug": "royal-temple-bridal-choker",
+      "name": {
+        "mr": "रॉयल टेंपल चोकर आणि झुमके",
+        "en": "Royal Temple Bridal Choker & Jhumkas"
+      },
+      "collectionSlug": "bridal",
+      "subType": { "mr": "चोकर", "en": "Choker" },
+      "image": "/images/catalogue/bridal-haar.jpg",
+      "purity": "22K (916) Hallmarked",
+      "weightRange": "32g – 45g",
+      "weightBucket": "30g-plus",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": false,
+      "isPublished": true
+    },
+    {
+      "id": "prod-08",
+      "sku": "NGD-CN-001",
+      "slug": "lakshmi-24k-gold-coin-5g",
+      "name": {
+        "mr": "लक्ष्मी २४ कॅरेट सुवर्ण नाणे (५ ग्रॅम)",
+        "en": "Lakshmi 24K Pure Gold Coin (5g)"
+      },
+      "collectionSlug": "coins",
+      "subType": { "mr": "नाणे", "en": "Gold Coin" },
+      "image": "/images/catalogue/gold-coin.jpg",
+      "purity": "24K (999.9) Pure Gold",
+      "weightRange": "1g / 2g / 5g / 10g",
+      "weightBucket": "under-5g",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": true,
+      "isPublished": true
+    },
+    {
+      "id": "prod-09",
+      "sku": "NGD-CN-002",
+      "slug": "investment-gold-bar-20g",
+      "name": {
+        "mr": "२४ कॅरेट गुंतवणूक गोल्ड बार",
+        "en": "24K Sealed Investment Gold Bar"
+      },
+      "collectionSlug": "coins",
+      "subType": { "mr": "गोल्ड बार", "en": "Gold Bar" },
+      "image": "/images/catalogue/gold-coin.jpg",
+      "purity": "24K (999.9) Pure Gold",
+      "weightRange": "10g / 20g / 50g",
+      "weightBucket": "15-30g",
+      "linkedTrustDocId": "trust-hallmark",
+      "isFeatured": false,
+      "isPublished": true
+    },
+    {
+      "id": "prod-10",
+      "sku": "NGD-SL-001",
+      "slug": "pure-silver-pooja-kalash-set",
+      "name": {
+        "mr": "शुद्ध चांदीचा पूजा कलश सेट",
+        "en": "Pure Silver Pooja Kalash & Diya Set"
+      },
+      "collectionSlug": "silver",
+      "subType": { "mr": "पूजा साहित्य", "en": "Pooja Article" },
+      "image": "/images/catalogue/silver-kalash.jpg",
+      "purity": "925 / 999 Silver",
+      "weightRange": "60g – 150g",
+      "weightBucket": "30g-plus",
+      "linkedTrustDocId": "trust-exchange",
+      "isFeatured": false,
+      "isPublished": true
+    }
+  ],
+  "trustDocuments": [
+    {
+      "id": "trust-hallmark",
+      "category": "hallmark",
+      "title": {
+        "mr": "BIS हॉलमार्क शुद्धतेची हमी",
+        "en": "BIS Hallmarked Gold Purity Assurance"
+      },
+      "summary": {
+        "mr": "प्रत्येक सुवर्ण दागिन्याची शुद्धता कॅरेटनुसार प्रमाणित केली जाते आणि बिलावर स्पष्ट वजन व शुद्धता नोंदवली जाते.",
+        "en": "Gold ornaments are supplied with transparent purity grading, documented net weight, and invoice clarity."
+      },
+      "documentStatus": {
+        "mr": "शोरूममधील BIS/HUID प्रमाणपत्राची प्रत अपलोड करणे बाकी आहे.",
+        "en": "BIS/HUID certificate copy pending upload."
+      },
+      "verifiedByOwner": false
+    },
+    {
+      "id": "trust-diamond",
+      "category": "certification",
+      "title": {
+        "mr": "प्रमाणित डायमंड गुणवत्ता",
+        "en": "Certified Diamond Grading"
+      },
+      "summary": {
+        "mr": "डायमंड दागिन्यांसोबत स्वतंत्र प्रयोगशाळेचे प्रमाणपत्र आणि ४सी (Cut, Clarity, Colour, Carat) तपशील दिला जातो.",
+        "en": "Diamond pieces include independent laboratory certification detailing Cut, Clarity, Colour, and Carat weight."
+      },
+      "documentStatus": {
+        "mr": "लॅब सर्टिफिकेशन नमुना दस्तऐवज अपलोड करणे बाकी आहे.",
+        "en": "Sample lab certification document pending upload."
+      },
+      "verifiedByOwner": false
+    },
+    {
+      "id": "trust-exchange",
+      "category": "exchange",
+      "title": {
+        "mr": "पारदर्शक एक्सचेंज व बायबॅक धोरण",
+        "en": "Transparent Exchange & Buyback Policy"
+      },
+      "summary": {
+        "mr": "जुन्या सोन्याची तपासणी तुमच्या समोर केली जाते आणि एक्सचेंज व बायबॅक अटी लेखी स्वरूपात स्पष्ट केल्या जातात.",
+        "en": "Old gold purity is tested openly in your presence with clear written terms for both exchange and buyback."
+      },
+      "documentStatus": {
+        "mr": "अधिकृत एक्सचेंज व बायबॅक धोरणाची पुष्टी करणे बाकी आहे.",
+        "en": "Official exchange and buyback policy document pending confirmation."
+      },
+      "verifiedByOwner": false
+    },
+    {
+      "id": "trust-making",
+      "category": "making_charges",
+      "title": {
+        "mr": "स्पष्ट मेकिंग चार्जेस व बिलिंग",
+        "en": "Transparent Making Charges & Billing"
+      },
+      "summary": {
+        "mr": "कोणतेही छुपे शुल्क नाही — खरेदीपूर्वी सोन्याचा दर, वजन आणि मेकिंग चार्जेस यांचा संपूर्ण हिशोब दिला जातो.",
+        "en": "No hidden deductions — gold rate, net weight, stone weight, and making charges are itemized upfront before billing."
+      },
+      "documentStatus": {
+        "mr": "शोरूम बिलिंग धोरणाची पुष्टी करणे बाकी आहे.",
+        "en": "Showroom making-charge policy wording pending confirmation."
+      },
+      "verifiedByOwner": false
+    }
+  ],
+  "jobOpenings": [
+    {
+      "id": "job-cashier",
+      "slug": "cashier",
+      "title": {
+        "mr": "कॅशियर (Cashier)",
+        "en": "Cashier"
+      },
+      "minExperience": {
+        "mr": "किमान १ ते २ वर्षे अनुभव (अंतिम खात्री बाकी)",
+        "en": "Minimum 1–2 years experience (confirm 1+ vs 2+)"
+      },
+      "eligibility": {
+        "mr": "पुरुष आणि महिला उमेदवार अर्ज करू शकतात",
+        "en": "Male and female candidates can apply"
+      },
+      "summary": {
+        "mr": "शोरूम बिलिंग, रोकड व डिजिटल पेमेंट व्यवहार, आणि दैनंदिन हिशोब अचूक सांभाळणे.",
+        "en": "Handle accurate showroom billing, cash/UPI/card counter reconciliation, and daily closing records."
+      },
+      "isWalkInActive": true,
+      "walkInDateTime": {
+        "mr": "तारीख व वेळ: [मालकांकडून निश्चित करणे बाकी]",
+        "en": "Date & Time: [To be supplied by showroom]"
+      },
+      "documentsToBring": {
+        "mr": "बायोडाटा (Resume), ओळखपत्र (ID Proof), पासपोर्ट फोटो",
+        "en": "Resume, ID proof, passport photo"
+      },
+      "isOpen": true
+    },
+    {
+      "id": "job-sales",
+      "slug": "sales-executive",
+      "title": {
+        "mr": "सेल्स एक्झिक्युटिव्ह (Sales Executive)",
+        "en": "Sales Executive"
+      },
+      "minExperience": {
+        "mr": "किमान २ वर्षे अनुभव",
+        "en": "Minimum 2 years experience"
+      },
+      "eligibility": {
+        "mr": "पुरुष आणि महिला उमेदवार अर्ज करू शकतात",
+        "en": "Male and female candidates can apply"
+      },
+      "summary": {
+        "mr": "ग्राहकांना सुवर्ण, डायमंड आणि वधू कलेक्शनची आपुलकीने व विश्वासार्ह माहिती देणे.",
+        "en": "Guide families warmly through Gold, Diamond, and Bridal collections with clarity on purity and design."
+      },
+      "isWalkInActive": true,
+      "walkInDateTime": {
+        "mr": "तारीख व वेळ: [मालकांकडून निश्चित करणे बाकी]",
+        "en": "Date & Time: [To be supplied by showroom]"
+      },
+      "documentsToBring": {
+        "mr": "बायोडाटा (Resume), ओळखपत्र (ID Proof), पासपोर्ट फोटो",
+        "en": "Resume, ID proof, passport photo"
+      },
+      "isOpen": true
+    }
+  ]
+}

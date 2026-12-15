@@ -1,0 +1,144 @@
+{
+  "nav": {
+    "home": "Home",
+    "collections": "Collections",
+    "whyNamo": "Why Namo",
+    "store": "Store & Contact",
+    "careers": "Careers",
+    "visitUs": "Visit Showroom",
+    "staffAdmin": "Staff CMS"
+  },
+  "hero": {
+    "eyebrow": "PURITY & SURETY • KALDA CORNER",
+    "title": "Trusted Gold & Diamond Jewellery for Every Family Milestone",
+    "subtitle": "Visit Namo Gold & Diamond at Matrix Business Center, Shriram Chowk, Kalda Corner, Chhatrapati Sambhajinagar for hallmarked gold, certified diamonds, and transparent billing.",
+    "primaryCta": "Explore Collections",
+    "secondaryCta": "Visit Showroom",
+    "whatsappCta": "Message on WhatsApp"
+  },
+  "rates": {
+    "eyebrow": "TODAY'S SHOWROOM RATES",
+    "gold24k": "24K Gold (10g)",
+    "gold22k": "22K 916 Gold (10g)",
+    "gold18k": "18K Gold (10g)",
+    "silver1kg": "Silver (1kg)",
+    "updated": "Updated",
+    "staleFallback": "Call 8010084418 for today's live showroom gold & silver rates."
+  },
+  "home": {
+    "promiseEyebrow": "OUR PROMISE",
+    "promiseTitle": "Purity & Surety in Every Gram",
+    "promiseAction": "Read Our Policies & Proofs",
+    "collectionsEyebrow": "CURATED COLLECTIONS",
+    "collectionsTitle": "Explore Jewellery by Category",
+    "featuredEyebrow": "SHOWROOM HIGHLIGHTS",
+    "featuredTitle": "Featured Designs",
+    "viewAllCollections": "View All Collections",
+    "showroomEyebrow": "VISIT OUR SHOWROOM",
+    "showroomTitle": "Experience Every Design in Person at Kalda Corner",
+    "showroomBody": "Bring your family to our showroom in Matrix Business Center, Shriram Chowk. Our team will walk you through purity certificates, weight options, and transparent making charges.",
+    "directionsCta": "Get Directions",
+    "callNowCta": "Call 8010084418",
+    "hiringBannerEyebrow": "WE ARE HIRING",
+    "hiringBannerTitle": "Walk-In Opportunities for Cashier & Sales Executive",
+    "hiringBannerCta": "View Open Roles"
+  },
+  "collections": {
+    "eyebrow": "CATALOGUE",
+    "title": "Jewellery Collections",
+    "subtitle": "Browse representative designs by weight range and purity. Tap \"Enquire on WhatsApp\" on any design to check in-stock availability at Kalda Corner.",
+    "exploreCategory": "Browse Designs",
+    "allCategories": "All Collections",
+    "filterPurity": "Purity",
+    "filterWeight": "Weight Range",
+    "allOption": "All",
+    "weightBuckets": {
+      "under-5g": "Under 5g",
+      "5-15g": "5g – 15g",
+      "15-30g": "15g – 30g",
+      "30g-plus": "30g+ Bridal & Heavy"
+    },
+    "enquireWhatsapp": "Enquire on WhatsApp",
+    "weightLabel": "Approx. Weight",
+    "noPriceNote": "Gold rates change daily, so weight and purity are shown here; enquire on WhatsApp for today's estimate.",
+    "emptyState": "No designs match the selected filters right now. Message us on WhatsApp for custom showroom options."
+  },
+  "whyNamo": {
+    "eyebrow": "PURITY & SURETY",
+    "title": "Why Families Trust Namo Gold & Diamond",
+    "subtitle": "We publish only what we can back with documentation — from hallmarking and diamond lab certificates to transparent old-gold exchange.",
+    "statusLabel": "Verification Status",
+    "verified": "Document Verified",
+    "pendingDoc": "Client Document Pending",
+    "ctaTitle": "Have a question about purity or exchange?",
+    "ctaButton": "Ask Our Showroom Team"
+  },
+  "store": {
+    "eyebrow": "KALDA CORNER SHOWROOM",
+    "title": "Store Details & Enquiry",
+    "addressTitle": "Showroom Address",
+    "hoursTitle": "Showroom Hours",
+    "parkingTitle": "Landmark & Parking",
+    "directContactTitle": "Direct Call & WhatsApp",
+    "mapTitle": "Directions to Matrix Business Center",
+    "openMaps": "Open in Google Maps",
+    "formEyebrow": "BOOK A VISIT OR ENQUIRE",
+    "formTitle": "Send a Showroom Enquiry",
+    "formSubtitle": "Share what you are looking for and our Kalda Corner team will call or message you back.",
+    "fields": {
+      "name": "Full Name",
+      "phone": "10-Digit Mobile Number",
+      "interest": "Jewellery Interest",
+      "visitDate": "Preferred Visit Date (Optional)",
+      "notes": "Design Reference or Notes (Optional)",
+      "submit": "Send Enquiry"
+    },
+    "interests": {
+      "gold": "Gold Jewellery",
+      "diamond": "Diamond Jewellery",
+      "bridal": "Bridal Collection",
+      "coins": "Coins & Bars",
+      "silver": "Silver & Pooja Articles",
+      "general": "General Showroom Visit"
+    },
+    "successTitle": "Thank you! Your enquiry has been received.",
+    "successBody": "Our showroom team will contact you shortly on your mobile number. You can also start a WhatsApp chat right now.",
+    "continueWhatsapp": "Chat on WhatsApp Now"
+  },
+  "careers": {
+    "eyebrow": "CAREERS AT NAMO GOLD & DIAMOND",
+    "title": "Join Our Showroom Team",
+    "subtitle": "We welcome warm, dependable professionals at our Kalda Corner showroom.",
+    "walkInTitle": "WALK-IN INTERVIEW",
+    "walkInBring": "What to Bring",
+    "applyCall": "Call 8010084418",
+    "applyWhatsapp": "Apply via WhatsApp",
+    "formTitle": "Quick Online Application",
+    "fields": {
+      "role": "Role Applying For",
+      "name": "Candidate Full Name",
+      "phone": "10-Digit Mobile Number",
+      "experience": "Relevant Experience (e.g. 2 years)",
+      "notes": "Brief Note (Optional)",
+      "submit": "Submit Application"
+    },
+    "successTitle": "Application submitted successfully!",
+    "successBody": "Thank you for applying to Namo Gold & Diamond. You may also call 8010084418 or visit Matrix Business Center during walk-in hours."
+  },
+  "mobileBar": {
+    "call": "Call",
+    "whatsapp": "WhatsApp",
+    "directions": "Directions"
+  },
+  "footer": {
+    "rights": "Namo Gold & Diamond. All rights reserved.",
+    "quickLinks": "Quick Links",
+    "collectionsLinks": "Collections",
+    "policyNote": "Weight and purity are shown in the catalogue; live rates are confirmed at the showroom."
+  },
+  "consent": {
+    "message": "We use essential cookies and, with your permission, analytics (GA4 / Meta Pixel) to improve your showroom experience.",
+    "accept": "Accept Analytics",
+    "essential": "Essential Only"
+  }
+}

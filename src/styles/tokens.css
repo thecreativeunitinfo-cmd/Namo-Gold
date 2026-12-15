@@ -1,0 +1,27 @@
+:root {
+  --purple-royal: #612A92;
+  --purple-deep: #441B5D;
+  --purple-panel: #2D1545;
+  --indigo: #442C6C;
+
+  --gold-light: #F4CC6C;
+  --gold-mid: #CC9C44;
+  --gold-deep: #B47C14;
+  --gold-text-on-white: #8A5F0A;
+
+  --gem-red: #CC4444;
+  --gem-yellow: #FCC41C;
+  --gem-green: #1C944C;
+  --gem-blue: #3C3494;
+
+  --cream: #FCE4B4;
+  --lavender: #F4E4FC;
+  --lilac-line: #B48CCC;
+  --white: #FFFFFF;
+
+  --gradient-gold: linear-gradient(135deg, #F4CC6C 0%, #CC9C44 50%, #B47C14 100%);
+
+  --font-display: var(--font-poppins), sans-serif;
+  --font-label: var(--font-montserrat), sans-serif;
+  --font-mr: var(--font-noto-devanagari), sans-serif;
+}
