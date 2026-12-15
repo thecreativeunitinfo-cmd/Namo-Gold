@@ -16,34 +16,37 @@ All user-facing routes support localized paths (`/mr/...` and `/en/...`).
 | `/collections/[slug]` | **Collection Category** | F2, F3 | v1 | Browse designs by purity/weight range and trigger prefilled WhatsApp enquiries |
 | `/why-namo` | **Why Namo** | Sitemap #3 | v1 | Present BIS hallmark, diamond certification proof, exchange & buyback policies |
 | `/store` | **Store & Contact** | F5, F6 | v1 | Drive showroom visits (map, hours, landmark, parking) & capture enquiry leads |
-| `/careers` | **Careers** | F7 | v1 | Support walk-in drives (Cashier, Sales Executive) & capture applications |
+| `/admin` | **Staff CMS Console** | F8, F10 | v1 | Update daily gold/silver rates, add designs, and show/hide products |
 | `/guides` & `/guides/[slug]` | **Buying Guides** | F11 | Phase 2 | Educate buyers on BIS Hallmark, Diamond 4Cs, and buying gold |
 | `/appointments` | **Book Showroom Visit** | F12 | Phase 2 | Schedule dedicated bridal/family showroom consultation slots |
 | `/savings-scheme` | **Gold Savings Scheme** | Scope P2 | Phase 2 | Explain monthly gold plans & capture callback enquiries |
+
+*(Note: `/careers` was removed from the active website scope.)*
 
 ---
 
 ## 2. Page-by-Page Wireframe & Section Specifications
 
 ### 2.1 Global Chrome (All Pages)
-- **Top Navigation (`Royal Purple #612A92` / `Deep Purple #441B5D`):**
-  - Left: Reversed Namo Gold & Diamond logo (`>= 160px` with tagline on desktop; `< 160px` without tagline on compact mobile).
-  - Center/Right: Links (`Home`, `Collections`, `Why Namo`, `Store & Contact`, `Careers`) + Language Toggle (`मराठी | EN`) + Primary CTA (`Visit Showroom` / `WhatsApp`).
+- **Top Navigation (Slim `#441B5D` Ribbon + Solid `#FFFFFF` Bar):**
+  - Left: Crisp uncompressed white-background Namo logo (`namo-logo-white.png`).
+  - Center/Right: Links (`Home`, `Collections`, `Why Namo`, `Store & Contact`) + Language Toggle (`मराठी | EN`) + Primary Gold CTA (`Visit Showroom`).
 - **Sticky Mobile Bar (`< 768px`, `Deep Purple #441B5D`):**
-  - 3 equal-width actions (`>= 48px` height): **Call** (`8010084418`), **WhatsApp**, **Directions**.
-- **Footer (`Deep Purple #441B5D` with subtle corner mandalas):**
-  - Brand logo + quick links + trust summary.
-  - **Mandatory Footer Strip (exact Brand Spec order):**
-    1. Phone (`8010084418`) with Gold Light (`#F4CC6C`) phone icon
-    2. Thin gold vertical/horizontal divider (`#CC9C44`)
+  - 3 equal-width actions (`>= 60px` height): **Call** (`8010084418`), **WhatsApp** (with `#25D366` `FaWhatsapp` badge on gold), **Directions**.
+- **Footer (`Solid #622993` matching `namo-logo-purple.png`):**
+  - Uncompressed purple brand logo + quick links + collection links.
+  - **Mandatory Footer Strip (`#2D1545`):**
+    1. Phone (`8010084418`) with `midnightGold` medallion phone icon
+    2. Thin gold divider (`#CC9C44`)
     3. Full address: `Matrix Business Center, Shriram Chowk, Kalda Corner, Chhatrapati Sambhajinagar`
 
 ### 2.2 Home Page (`/[locale]`) — F1, F8
-1. **Hero Section:** Deep Purple (`#441B5D`) canvas with tone-on-tone corner mandalas, Cream (`#FCE4B4`) headline, `Purity & Surety` gold eyebrow + 48px gold rule, dual CTAs: Primary Gold (`Explore Collections`) + Secondary Gold-outline (`Visit Kalda Corner Showroom`).
-2. **Daily Gold & Silver Rate Bar (F8):** Midnight Panel (`#2D1545`) strip with `1px` Lilac Line (`#B48CCC`) border showing 24K, 22K, Silver rates + timestamp (`Last updated`) + *"Indicative showroom rates"* note.
-3. **Purity & Surety Pillars (3–4 Cards):** Hallmarked Gold, Certified Diamonds, Transparent Making & Exchange, Family-First Service (each backed by documents on `/why-namo`).
-4. **Featured Collections Grid:** 5 category cards (`Gold`, `Diamond`, `Bridal`, `Coins`, `Silver`) with 4:5 studio photography and category links.
-5. **Showroom Spotlight & Quick Enquiry CTA:** Showroom photo, parking/landmark callout (`Matrix Business Center, Shriram Chowk, Kalda Corner`), Google Maps preview, and WhatsApp/Call actions.
+1. **Hero Section:** Velvet purple gradient mesh (`HeroLuxuryBackdrop`) with concentric gold arch behind `hero-bridal-showcase.jpg`, Cream (`#FCE4B4`) headline, `Purity & Surety` badge, dual CTAs: Primary Gold (`Explore Collections`) + Secondary Gold-outline (`Visit Showroom`). *(WhatsApp CTA removed from Hero per design refinement.)*
+2. **Daily Gold & Silver Rate Bar (F8):** Midnight Panel (`#2D1545`) strip showing 24K, 22K, 18K, and Silver rates + timestamp + disclaimer, with a `> 36h` staleness fallback to calling `8010084418` (manual CMS updates in v1; live market API sync deferred to Phase 2).
+3. **Purity & Surety Pillars (White Editorial Section):** Crisp `#FFFFFF` lattice (`IvoryLatticeBackdrop`), Indigo `#442C6C` headings, Dark Gold `#8A5F0A` eyebrows, and `royalGold` circular medallion icons linking to `/why-namo`.
+4. **Featured Collections Grid (Deep Purple):** 5 category cards (`Gold`, `Diamond`, `Bridal`, `Coins`, `Silver`) with studio photography and category links.
+5. **Featured Designs Gallery (White Editorial Section):** Midnight Panel product cards with `4:5` photography, purity/weight metadata, and prefilled WhatsApp CTAs.
+6. **Showroom Spotlight:** Balanced 2-column card with `showroom-editorial.jpg`, Kalda Corner address, Directions, Call `8010084418`, and WhatsApp actions.
 
 ### 2.3 Collections & Category Pages (`/[locale]/collections/[slug]`) — F2, F3
 1. **Category Header:** Gold eyebrow (`COLLECTION`), Cream H2 (`Gold Jewellery` / `सुवर्ण दागिने`), short trust note (e.g., BIS 916 Hallmarked).
@@ -65,10 +68,11 @@ All user-facing routes support localized paths (`/mr/...` and `/en/...`).
 2. **Interactive Map:** Lazy-loaded Google Maps embed (loaded on scroll/click to protect `< 3s` 4G initial load).
 3. **Showroom Visit / Design Enquiry Form (F6):** Name, Phone, Interest (`Gold`, `Diamond`, `Bridal`, `Coins`, `Silver`, `General`), Preferred Visit Date, Notes → validates and sends alert to showroom team.
 
-### 2.6 Careers (`/[locale]/careers`) — F7
-1. **Walk-In Interview Banner (When Active):** Highlights headline `WALK-IN INTERVIEW | थेट मुलाखत`, date/time, venue, required documents (`Resume, ID proof, passport photo`), and QR/WhatsApp quick-apply.
-2. **Open Role Cards:** Configurable via CMS (`Cashier`, `Sales Executive`), displaying experience requirement, gender-inclusive eligibility (`Male and female candidates can apply`), responsibilities, and 3 apply paths: **Call `8010084418`**, **Apply on WhatsApp**, or **Online Form**.
-3. **Career Application Form:** Role selector, Name, Phone, Experience (years), Resume upload (`PDF/DOCX/Image <= 3 MB`).
+### 2.6 Staff CMS Console (`/[locale]/admin`) — F8, F10
+- **Daily Gold & Silver Rates:** Edit 24K, 22K, 18K, and Silver rates and toggle visibility (`POST /api/admin/cms`).
+- **Catalogue Manager:** Add new bilingual designs (SKU, EN/MR name, category, purity, weight range, weight bucket) and show/hide existing items without developer assistance.
+
+*(Note: Careers section removed from website v1.)*
 
 ---
 

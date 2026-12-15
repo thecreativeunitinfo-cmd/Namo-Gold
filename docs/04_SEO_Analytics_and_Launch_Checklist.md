@@ -8,7 +8,7 @@
 ## 1. Local & Technical SEO Specification
 
 ### 1.1 Structured Data (JSON-LD)
-Render valid JSON-LD on every page (`JewelryStore` / `LocalBusiness`), plus `JobPosting` on active `/careers` roles.
+Render valid `JewelryStore` JSON-LD on every localized page. *(Note: `JobPosting` schema and `/careers` route were removed per updated v1 scope.)*
 
 ```json
 {
@@ -58,12 +58,11 @@ Render valid JSON-LD on every page (`JewelryStore` / `LocalBusiness`), plus `Job
 
 | PRD Goal & 90-Day Target | Event Name (GA4 + Meta) | Trigger & Required Parameters |
 | :--- | :--- | :--- |
-| **Drive showroom visits** (`150/mo`) | `tap_call` | Tap on any `tel:+918010084418` link (`location`: `sticky_bar`, `header`, `footer`, `store_page`, `careers`) |
+| **Drive showroom visits** (`150/mo`) | `tap_call` | Tap on any `tel:+918010084418` link (`location`: `sticky_bar`, `header`, `footer`, `store_page`) |
 | **Drive showroom visits** (`150/mo`) | `tap_directions` | Tap on Google Maps / Directions link (`location`: `sticky_bar`, `store_page`) |
-| **Generate leads** (`100/mo`) | `click_whatsapp` | Tap on any WhatsApp CTA (`context`: `product_card`, `sticky_bar`, `careers`, `store_page`; `product_sku`, `category`) |
+| **Generate leads** (`100/mo`) | `click_whatsapp` | Tap on any WhatsApp CTA (`context`: `product_card`, `sticky_bar`, `store_page`, `showroom_section`, `why_namo`; `product_sku`, `category`) |
 | **Generate leads** (`100/mo`) | `submit_enquiry` | Successful `/api/enquiry` response (`interest`, `locale`) |
 | **Build trust** (`2.5 pages/session`) | `view_collection` | View of `/collections/[slug]` (`category`, `locale`) |
-| **Support hiring** (`20/drive`) | `submit_career_application` | Successful `/api/careers` submission or career WhatsApp/Call tap (`role`, `apply_method`) |
 | **Engagement** | `toggle_language` | Language switch (`from_locale`, `to_locale`) |
 
 ---
@@ -80,13 +79,13 @@ Render valid JSON-LD on every page (`JewelryStore` / `LocalBusiness`), plus `Job
 ### 3.2 Functional & Device QA
 - [ ] Test **Sticky Mobile Bar** (`Call`, `WhatsApp`, `Directions`) on Android Chrome (360px & 412px) and iOS Safari (375px & 430px), confirming no overlap with consent banner or footer.
 - [ ] Test WhatsApp prefill links from 3 different product cards (both English and Marathi) on mobile WhatsApp app & WhatsApp Web.
-- [ ] Submit Enquiry Form & Career Application Form with valid and invalid inputs; verify manager notification arrives within 60 seconds.
+- [ ] Submit Enquiry Form with valid and invalid inputs; verify manager notification/log arrives cleanly.
 - [ ] Verify Daily Gold Rate widget displays updated values and gracefully switches to *"Call 8010084418"* when timestamp is simulated `> 36 hours` old.
 - [ ] Verify CMS staff workflow: hide a product → webhook triggers → product disappears from live site within seconds.
 
 ### 3.3 Performance, SEO & Security QA
 - [ ] Lighthouse Mobile (Simulated Fast 4G): **Performance >= 90**, **LCP < 3.0s**, **Accessibility >= 95**, **SEO >= 95**.
-- [ ] Validate JSON-LD via Google Rich Results Test (`JewelryStore`, `JobPosting`).
+- [ ] Validate JSON-LD via Google Rich Results Test (`JewelryStore`).
 - [ ] Confirm `/sitemap.xml` and `/robots.txt` return `200 OK` and include both `/mr` and `/en` routes.
 - [ ] Verify HTTPS redirect, security headers (`CSP`, `X-Frame-Options`, `Referrer-Policy`), and Turnstile spam protection.
 
@@ -94,5 +93,5 @@ Render valid JSON-LD on every page (`JewelryStore` / `LocalBusiness`), plus `Job
 - [ ] Cut over DNS & verify SSL certificate issuance.
 - [ ] Submit `sitemap.xml` in Google Search Console.
 - [ ] Update Google Business Profile, Instagram bio, and Facebook page with live website URL.
-- [ ] Print/generate QR code pointing to `https://<domain>/careers` (with `?utm_source=walkin_poster&utm_medium=qr`) for the showroom hiring poster.
+- [ ] Confirm whether live bullion API sync is enabled in Phase 2 or staff updates daily rates via `/[locale]/admin`.
 - [ ] **Day 30 Review:** Audit GA4/GBP metrics against PRD Section 2 baseline targets and calibrate 90-day goals with the owner.

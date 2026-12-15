@@ -1,7 +1,7 @@
 # 05 — Client Onboarding & Content Supply Workbook
 
 **Project:** Namo Gold & Diamond Website  
-**Purpose:** Single intake workbook for Phase 0 sign-off—resolving all [PRD Open Questions (Section 12)](file:///d:/Projects/Namo%20Gold/Namo_Gold_Diamond_PRD.md#L142-L152) and collecting assets listed in [PRD Section 7](file:///d:/Projects/Namo%20Gold/Namo_Gold_Diamond_PRD.md#L94-L107).
+**Purpose:** Single intake workbook for Phase 0 sign-off—resolving all [PRD Open Questions (Section 12)](Namo_Gold_Diamond_PRD.md) and collecting assets listed in [PRD Section 7](Namo_Gold_Diamond_PRD.md).
 
 ---
 
@@ -17,10 +17,9 @@
 | **6** | Gold savings schemes | Are gold savings schemes offered? Confirm if deferred to Phase 2 or need a v1 info mention | `[ ] Phase 2` / `[ ] Mention in v1` |
 | **7** | Public Phone & WhatsApp | Confirm `8010084418` is the single public number for both calls and WhatsApp enquiries | `[ ] Confirmed` / `[ ] Other:` |
 | **8** | Store hours & weekly off | Exact opening/closing hours and weekly closed day (if any) + parking instructions | `Hours:` / `Parking:` |
-| **9** | Daily gold/silver rate widget | Include in v1 via morning staff CMS update? Or defer? | `[ ] Staff CMS Update` / `[ ] Defer` |
-| **10** | **Hiring Copy Discrepancy** | Content Kit Fix 3 suggests making both roles *"Minimum 2 years experience"*, while the suggested copy table lists **Cashier (1+ year)** and **Sales Executive (2+ years)**. Which is final? | `[ ] Cashier 1+ / Sales 2+` / `[ ] Both 2+` |
-| **11** | Walk-in interview schedule | Date(s) and time window for the current hiring drive | `Date:` / `Time:` |
-| **12** | Tech stack sign-off | Approve recommended **Next.js + Sanity CMS** (or request WordPress) | `[ ] Next.js + Sanity` / `[ ] WordPress` |
+| **9** | Daily gold/silver rate widget | Current build uses manual Staff CMS entry (`/[locale]/admin`) with 36h staleness guard. Confirm whether to keep manual updates or integrate a paid live bullion API + local spread formula | `[ ] Manual Staff CMS` / `[ ] Live Bullion API` |
+| **10** | **Website Scope Update** | Careers/Hiring section has been removed from the website build; confirm offline poster wording separately if needed | `[x] Removed from Website` |
+| **11** | Production CMS & Hosting | Current build runs Next.js 16 + Local CMS (`seed.json`/overrides). Confirm Vercel/Cloudflare hosting and optional Sanity Studio upgrade | `[ ] Vercel + Sanity` / `[ ] Vercel Only` |
 
 ---
 

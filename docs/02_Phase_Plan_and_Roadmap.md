@@ -11,10 +11,10 @@
 ```mermaid
 flowchart LR
     P0["Phase 0 (Week 1): Discovery, Assets & Sign-Off"] --> P1A["Phase 1A (Weeks 2-3): Design System & Page Prototypes"]
-    P1A --> P1B["Phase 1B (Weeks 4-5): Build, CMS & Catalogue Upload"]
-    P1B --> P1C["Phase 1C (Week 6): QA, SEO & MVP Launch"]
-    P1C --> P2["Phase 2 (Weeks 7-10): Guides, Appointments, Rate API & Savings"]
-    P2 --> P3["Phase 3 (Months 3-6+): Shortlist Tray, Hindi Locale & CRM"]
+    P1A --> P1B["Phase 1B (Done): Build, Nano Banana Assets, CMS & UI"]
+    P1B --> P1C["Phase 1C (Next): Client Content Sign-Off, QA & Launch"]
+    P1C --> P2["Phase 2: Buying Guides, Appointments & Live Bullion Rate Sync"]
+    P2 --> P3["Phase 3: Shortlist Tray, Hindi Locale & CRM"]
 ```
 
 ---
@@ -29,7 +29,7 @@ flowchart LR
    - Confirm whether Kalda Corner is the sole branch.
    - Confirm launch languages (Marathi + English baseline; Hindi deferred or included).
    - Confirm official public phone/WhatsApp (`8010084418`), store hours, and parking notes.
-   - Resolve Walk-In Hiring copy discrepancy from Content Kit: confirm whether Cashier requires **1+ year** or standardized **2+ years** experience, plus interview dates/times.
+   - *(Note: Careers/Hiring was removed from the active website scope; retain only for offline walk-in posters if needed.)*
    - Confirm Daily Gold/Silver Rate source (staff CMS daily entry vs. external bullion feed).
 2. **Brand & Visual Asset Collection:**
    - Obtain original vector logo files (`.svg` or `.ai`) or transparent high-res PNGs (primary on white + reversed on Royal Purple `#612A92`).
@@ -55,12 +55,12 @@ flowchart LR
 
 ## Phase 1 — MVP Brand Showroom Website (Weeks 2–6)
 
-**Goal:** Deliver and launch the bilingual (Marathi + English) catalogue and enquiry-led showroom website covering all **Must** (F1–F6) and core **Should** (F7–F10) requirements.
+**Goal:** Deliver and launch the bilingual (Marathi + English) catalogue and enquiry-led showroom website covering **F1–F6, F8–F10**. *(Codebase implemented & pushed to GitHub; awaiting client photos, policy documents, and domain cutover for launch.)*
 
 ### Week 2: Design System & Homepage Design
 - **Tasks:**
   - Implement CSS design tokens (`tokens.css`), font loading (`Poppins`, `Montserrat`, `Noto Sans Devanagari`), and WCAG contrast checks.
-  - Build core UI library: Primary/Secondary/WhatsApp buttons, Section Headers, Midnight Panel cards (`16px` radius, `#B48CCC` border), Form Fields, Corner Mandala & Gold Filigree SVGs.
+  - Build core UI library with **shadcn/ui** (`Button`, `Badge`, `Card`, `CardLight`, `ShadcnIconBadge`, `WhatsAppBadgeIcon` with `FaWhatsapp`), Section Headers, pure CSS backdrops (`HeroLuxuryBackdrop`, `PurpleGoldAura`, `IvoryLatticeBackdrop`), and uncompressed PNG brand logos.
   - Design & prototype **Home Page (F1)**: Hero with `Purity & Surety` promise, Daily Gold/Silver Rate strip (F8), Featured Collections grid, Why Namo trust highlights, Store CTA, and Footer Strip.
   - Build **Sticky Mobile Bar (F4)** (`Call | WhatsApp | Directions`).
 - **Deliverable:** Live staging preview of Design System + Home Page (Desktop & Mobile 375px) for owner review.
@@ -70,7 +70,7 @@ flowchart LR
   - Design & prototype **Collections Overview & Category Pages (F2)**: Gold, Diamond, Bridal, Silver, Coins + Product Cards (F3) with 4:5 photos, weight range, purity, and prefilled WhatsApp enquiry.
   - Design & prototype **Why Namo Page**: Purity promise, BIS Hallmark, diamond certification proof gallery, exchange & buyback policy.
   - Design & prototype **Store & Contact Page (F5 & F6)**: Interactive/embedded Google Map, store hours, landmark & parking notes, and Enquiry Form.
-  - Design & prototype **Careers Page (F7)**: Walk-in interview banner, Cashier & Sales Executive role cards, Call/WhatsApp/Form apply options.
+  - ~~Design & prototype **Careers Page (F7)**~~ *(Removed from website scope per project direction).*
   - Conduct **Owner Design Review** (Marathi & English copy walkthrough); lock UI before full backend/CMS wiring.
 - **Deliverable:** Owner sign-off on all 5 core page templates.
 
@@ -87,7 +87,7 @@ flowchart LR
 
 ### Week 6: Testing, SEO Setup, Consent & Launch
 - **Tasks:**
-  - Implement `JewelryStore` + `LocalBusiness` + `JobPosting` JSON-LD schemas and bilingual `hreflang` tags.
+  - Implement `JewelryStore` JSON-LD schema, `sitemap.ts`, `robots.ts`, and bilingual `hreflang` tags.
   - Configure Consent Notice + GA4 + Meta Pixel event tracking mapped to 90-day KPIs.
   - Execute full QA suite: mobile responsiveness (360px–430px Android devices), Fast 4G Lighthouse audit (`< 3.0s` LCP/FCP), WCAG contrast verification, WhatsApp deep-link testing, form submission tests.
   - Production DNS cutover, SSL verification, Google Search Console sitemap submission, and GBP website URL update.
@@ -108,8 +108,8 @@ flowchart LR
 | **2.1 Jewellery Buying Guides (F11)** | PRD Section 5 (Could) & Section 6 (Phase 2) | Dedicated `/guides` hub in Marathi & English covering: *How to Verify BIS Hallmark (HUID)*, *Understanding Diamond 4Cs*, *How to Buy Gold & Understand Making Charges*, *Bridal Trousseau Checklist*. |
 | **2.2 Showroom Appointment Booking (F12)** | PRD Section 5 (Could) | Slot-based booking form (date + morning/afternoon/evening showroom window + preferred jewellery category + bridal group size) with WhatsApp/calendar confirmation. |
 | **2.3 Gold Savings Scheme Enquiry** | PRD Section 4 (Out of scope v1 → Phase 2) | Dedicated explanatory page for monthly gold savings plans (rules, maturity benefits, FAQ, legal disclaimers) + WhatsApp/callback lead capture (no online payment unless regulatory/payment gateway scope is approved separately). |
-| **2.4 Automated Bullion Rate Option** | PRD F8 Enhancement | Scheduled cron/feed fetch from an approved Indian bullion rate source with automatic morning sync + CMS manual override capability. |
-| **2.5 Walk-In QR & Social Integration** | Content Kit Review Fix 5 | Dedicated fast-loading `/careers#walkin` mobile URL optimized for QR codes printed on showroom posters and Instagram stories, with UTM attribution. |
+| **2.4 Automated Bullion Rate Sync** | PRD F8 Enhancement | Connect `/api/rates` or scheduled cron to an approved Indian bullion API / local Chhatrapati Sambhajinagar spread formula with manual override in `/admin` (replacing static seed/manual-only rates). |
+| **2.5 Production Headless CMS (Optional)** | F10 Cloud Upgrade | Migrate local `seed.json` + `/api/admin/cms` overrides to Sanity Studio if multi-user remote editing on Vercel/serverless is needed. |
 
 ---
 
